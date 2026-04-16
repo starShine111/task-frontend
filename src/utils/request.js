@@ -2,7 +2,7 @@ import axios from 'axios';
 import {ElMessage} from "element-plus";
 
 const request = axios.create({
-    baseURL:'http://47.239.198.231：9092',
+    baseURL:`http://47.239.198.231：9092`,
     timeout:30000
 });
 
